@@ -1,6 +1,6 @@
 ## TIL 
 - 자바 문법: 배열과 예외처리, 클래스와 객체
-- CS 지식(?): 메소드와 함수의 차이, 자바의 메모리 구조 및 GC 작동원리 ~~이해 했다는 뜻은 아니다~~
+- CS 지식(?): [메소드와 함수의 차이](https://github.com/PhilSoGooood/TIL/blob/master/java/function%20and%20method.md), [자바의 메모리 구조 및 GC 작동원리](https://github.com/PhilSoGooood/TIL/blob/master/java/%EC%9E%90%EB%B0%94%EC%9D%98%20%EB%A9%94%EB%AA%A8%EB%A6%AC%20%EA%B5%AC%EC%A1%B0.md) ~~이해 했다는 뜻은 아니다~~
 
 
 ## Daily 회고 
