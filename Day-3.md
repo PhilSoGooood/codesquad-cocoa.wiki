@@ -2,7 +2,8 @@
 ### 자바 문법: 클랙스와 객체
 - void는 메소드에서 return하지 않을 때 사용
 - static은 전역 변수와 전역 함수를 만드는 것. static 메소드는 static 멤버만 접근 가능. 다만 계속해서 메모리를 사용하기 때문에 가능하면 안쓰도록 노력하자! 
-- public은 패키지와 관련없이 모든 클래스, protected는 동일 패키지와 자식 클래스, default는 같은 패키지의 클래스, private는 동일 클래스에서만 접근가능
+- public은 패키지와 관련없이 모든 클래스, protected는 동일 패키지와 자식 클래스, default는 같은 패키지의 클래스, private는 동일 클래스에서만 접근가능.  
+이제 public static void main이 무슨 의미인지 알 수 있게 되었다 :)
 
 ### git
 잔디가 안심어지기에 무엇이 문제인가 했더니 local에 등록된 email 주소와 github에 등록된 메일이 달라서 발생!
